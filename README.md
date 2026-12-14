@@ -58,16 +58,10 @@ On-time delivery, late delivery rates, review scores, and repeat purchasing beha
 
 ## Key Findings
 
-The final analysis identifies:
-
-- The size and purchasing behavior of the customer base.
-- The proportion of customers who return for additional purchases.
-- Revenue contribution from repeat customers.
-- Product categories with the strongest revenue contribution.
-- Geographic differences in customer behavior.
-- The relationship between delivery performance and review scores.
-- Customer retention patterns across acquisition cohorts.
-- The concentration of revenue among high-value customers.
+- Only 3.12% of 96,096 customers placed a repeat order.
+- Repeat customers generated about 944k of 16.01M in payment value.
+- 8.11% of delivered orders arrived late.
+- Top revenue category: health & beauty (beleza_saude)
 
 ## Data Quality
 
